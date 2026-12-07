@@ -42,17 +42,17 @@
     "hooks:install": "git config core.hooksPath .githooks"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@prisma/client": "^6.2.1",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "prisma": "^6.2.1",
     "tsx": "^4.23.15",
-    "turbo": "^2.11.11",
-    "typescript-eslint": "^8.72.2"
+    "turbo": "^2.11.13",
+    "typescript-eslint": "^8.74.0"
   },
   "pnpm": {
     "overrides": {
