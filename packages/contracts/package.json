@@ -15,5 +15,5 @@
     "test": "node --import tsx --test src/*.test.ts",
     "build": "tsc"
   },
-  "devDependencies": { "tsx": "^4.23.15", "typescript": "^5.9.3" }
+  "devDependencies": { "tsx": "^4.23.16", "typescript": "^5.9.3" }
 }
